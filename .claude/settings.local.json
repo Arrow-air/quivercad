@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(python battery_walls.py:*)",
+      "Bash(python:*)"
+    ]
+  }
+}
